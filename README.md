@@ -8,3 +8,4 @@ A 100% pure HTML5 Canvas sci-fi arena shooter game with synthesized Web Audio SF
 - **Shift / Right-Click:** Hyper Dash
 - **E / Q:** EMP Nuke Bomb
 - **P / Esc:** Pause
+
